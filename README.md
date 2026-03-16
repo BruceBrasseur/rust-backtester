@@ -4,7 +4,7 @@ A backtesting platform for trading strategies, built with a Rust simulation engi
 
 The engine enforces strict execution semantics: signals are computed on bar close and orders fill at the next bar's open price, with configurable fees, slippage, and borrow/funding costs. Results include a full tear-sheet with interactive charts, trade markers, and a reproducible config.
 
-**Disclaimer:** For educational and demonstration purposes only. Not investment advice.
+**Live:** [rust-backtester.brasseur.dev](https://rust-backtester.brasseur.dev/)
 
 ---
 
